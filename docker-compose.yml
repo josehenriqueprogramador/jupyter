@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  anaconda-desktop:
+    build: .
+    container_name: anaconda-desktop
+    ports:
+      - "8080:8080"
+      - "8888:8888"
+    volumes:
+      - ./workspace:/workspace
+    restart: unless-stopped
